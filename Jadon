@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine?</title>
+  <style>
+    body {
+      background-color: #ffd1dc;
+      font-family: "Segoe UI", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      max-width: 420px;
+    }
+
+    h1 {
+      color: #d63384;
+    }
+
+    button {
+      margin: 10px;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      background-color: #ff69b4;
+      color: white;
+    }
+
+    #result {
+      display: none;
+      margin-top: 20px;
+    }
+
+    #result img {
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 10px;
+    }
+
+    #result p {
+      font-size: 20px;
+      color: #d63384;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Ella Kingsley 💕</h1>
+
+    <div id="question">
+      <p>Will you be my Valentine?</p>
+      <button onclick="showLove()">Yes</button>
+      <button onclick="showLove()">Yes</button>
+    </div>
+
+    <div id="result">
+      <!-- LOCAL IMAGE -->
+      <img src="otters.jpg" alt="Otters holding hands">
+      <p>Thank you peach 🍑💗</p>
+    </div>
+  </div>
+
+  <script>
+    function showLove() {
+      document.getElementById("question").style.display = "none";
+      document.getElementById("result").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
